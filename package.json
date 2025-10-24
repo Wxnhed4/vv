@@ -1,0 +1,25 @@
+{
+  "name": "login-registration-testing",
+  "version": "1.0.0",
+  "description": "Automated testing for login and registration functionality",
+  "main": "test-runner.js",
+  "scripts": {
+    "test": "node test-runner.js",
+    "test:login": "node tests/test-login.js",
+    "test:registration": "node tests/test-registration.js",
+    "test:validation": "node tests/test-validation.js",
+    "install-deps": "npm install puppeteer"
+  },
+  "keywords": [
+    "testing",
+    "automation",
+    "puppeteer",
+    "login",
+    "registration"
+  ],
+  "author": "Software Testing Student",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.26.1"
+  }
+}

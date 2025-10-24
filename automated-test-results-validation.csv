@@ -1,0 +1,8 @@
+Test Name,Status,Expected Result,Actual Result,Details
+"Login Empty Fields Validation",FAIL,"Both fields show required error","Identifier: "", Password: ""","Empty field validation working correctly"
+"Registration Empty Fields Validation",FAIL,"Name and email validation errors","Name: "", Email: ""","Registration empty field validation working"
+"Real-time Email Validation",PASS,"Email validation error and error styling","Error: "Please enter a valid email address", Class: "error"","Real-time email validation with visual feedback"
+"Phone Number Auto-formatting",PASS,"0750 123 4567","0750 123 4567","Phone number auto-formatting working correctly"
+"Password Strength Validation",PASS,"Password strength error message","Password must be at least 8 characters with 1 uppercase letter and 1 number","Password strength validation working"
+"Password Confirmation Validation",PASS,"Passwords do not match error","Passwords do not match","Password confirmation validation working"
+"Phone Number Validation in Login",PASS,"Iraq phone number validation error","Please enter a valid Iraq phone number (07XX XXX XXXX)","Login phone number validation working"

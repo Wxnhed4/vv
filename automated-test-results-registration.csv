@@ -1,0 +1,7 @@
+Test Name,Status,Expected Result,Actual Result,Details
+"Valid Registration",PASS,"Registration successful message","Registration successful! You can now login.","Test email used: testuser1761316553657@example.com"
+"Email Already Exists",FAIL,"Email already registered error","","Duplicate email validation working"
+"Invalid Phone Format",PASS,"Valid Iraq phone number error","Please enter a valid Iraq phone number (07XX XXX XXXX)","Phone number format validation working"
+"Age Below 18",FAIL,"Must be 18 years or older error","","Age validation working correctly"
+"Weak Password",PASS,"Password requirements error","Password must be at least 8 characters with 1 uppercase letter and 1 number","Password strength validation working"
+"Password Mismatch",PASS,"Passwords do not match error","Passwords do not match","Password confirmation validation working"

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Registration Testing App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        
+        <div id="loginSection" class="form-section active">
+            <div class="form-container">
+                <h2>Login</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginIdentifier">Email or Phone Number</label>
+                        <input type="text" id="loginIdentifier" name="loginIdentifier"
+                               placeholder="Enter email or phone number" required>
+                        <span class="error-message" id="loginIdentifierError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" name="loginPassword"
+                               placeholder="Enter your password" required>
+                        <span class="error-message" id="loginPasswordError"></span>
+                    </div>
+
+                    <!-- Developer Mode Section -->
+                    <div class="developer-mode-section">
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="developerMode">
+                                <span class="checkmark"></span>
+                                Developer Mode (Bypass Lockout)
+                            </label>
+                        </div>
+
+                        <div id="developerControls" class="developer-controls" style="display: none;">
+                            <div class="dev-info">
+                                <p><strong>Developer Mode Active</strong></p>
+                                <p>Failed attempts: <span id="failedAttemptsCount">0</span></p>
+                                <button type="button" id="clearFailedAttempts" class="btn-dev">
+                                    Clear Failed Attempts
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Login</button>
+                    <p class="form-switch">
+                        Don't have an account? <a href="#" onclick="showRegistration()">Register</a>
+                    </p>
+                </form>
+
+                <div id="loginMessage" class="message"></div>
+            </div>
+        </div>
+
+        
+        <div id="registrationSection" class="form-section">
+            <div class="form-container">
+                <h2>Register</h2>
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="regName">Full Name</label>
+                        <input type="text" id="regName" name="regName"
+                               placeholder="Enter your full name" required>
+                        <span class="error-message" id="regNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regEmail">Email Address</label>
+                        <input type="email" id="regEmail" name="regEmail"
+                               placeholder="Enter your email" required>
+                        <span class="error-message" id="regEmailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regPhone">Phone Number</label>
+                        <input type="tel" id="regPhone" name="regPhone"
+                               placeholder="07XX XXX XXXX" maxlength="13" required>
+                        <span class="error-message" id="regPhoneError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regAge">Age</label>
+                        <input type="number" id="regAge" name="regAge"
+                               placeholder="Enter your age" min="18" max="120" required>
+                        <span class="error-message" id="regAgeError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regPassword">Password</label>
+                        <input type="password" id="regPassword" name="regPassword"
+                               placeholder="Enter your password" required>
+                        <span class="error-message" id="regPasswordError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regConfirmPassword">Confirm Password</label>
+                        <input type="password" id="regConfirmPassword" name="regConfirmPassword"
+                               placeholder="Confirm your password" required>
+                        <span class="error-message" id="regConfirmPasswordError"></span>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Register</button>
+                    <p class="form-switch">
+                        Already have an account? <a href="#" onclick="showLogin()">Login</a>
+                    </p>
+                </form>
+
+                <div id="registrationMessage" class="message"></div>
+            </div>
+        </div>
+
+        
+        <div id="dashboardSection" class="form-section">
+            <div class="form-container">
+                <h2>Dashboard</h2>
+                <div class="dashboard-content">
+                    <h3>Welcome, <span id="userName"></span>!</h3>
+                    <p>You have successfully logged in.</p>
+                    <div class="user-info">
+                        <p><strong>Email:</strong> <span id="userEmail"></span></p>
+                        <p><strong>Phone:</strong> <span id="userPhone"></span></p>
+                        <p><strong>Age:</strong> <span id="userAge"></span></p>
+                    </div>
+                </div>
+                <button onclick="logout()" class="btn-secondary">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

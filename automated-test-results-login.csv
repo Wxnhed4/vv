@@ -1,0 +1,6 @@
+Test Name,Status,Expected Result,Actual Result,Details
+"Valid Login with Email",PASS,"Welcome, Test User!","Welcome, Test User!","Email displayed: test@example.com"
+"Valid Login with Phone",PASS,"0750 184 2260","0750 184 2260","Phone number formatted correctly"
+"Invalid Email Format",FAIL,"Error message about invalid email","Please enter a valid Iraq phone number (07XX XXX XXXX)","Email validation working correctly"
+"Wrong Password",PASS,"Invalid credentials error message","Invalid credentials. 2 attempts remaining.","Password validation working correctly"
+"Account Lockout After 3 Failed Attempts",PASS,"Account locked message","Account is locked due to too many failed attempts. Please try again in 30 minutes.","Account lockout mechanism working correctly"

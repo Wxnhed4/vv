@@ -1,0 +1,9 @@
+Command,Target,Value
+open,index.html,""
+click,css=button[type="submit"],""
+waitForElementVisible,id=loginIdentifierError,"2000"
+verifyText,id=loginIdentifierError,"Email or phone number is required"
+type,id=loginIdentifier,"test@example.com"
+type,id=loginPassword,"Password123"
+click,css=button[type="submit"],""
+screenshot,screenshots/validation-complete.png,""
